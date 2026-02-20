@@ -1,6 +1,8 @@
 let btn = document.querySelector("#btn");
 let content = document.querySelector("#content");
 let voice = document.querySelector("#voice");
+let micBtn = document.querySelector("#micBtn");
+let micText = document.querySelector("#micText");
 
 function speak(text) {
     let text_speak=new SpeechSynthesisUtterance(text);
@@ -28,27 +30,44 @@ window.addEventListener("load", () => {
 })
 let SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
 let recognition = new SpeechRecognition();
-recognition.onresult=(event) => {
+recognition.onresult = (event) => {
     let transcript = event.results[event.results.length - 1][0].transcript;
-
-    let content = document.querySelector("#content");
-    content.innerHTML = transcript;
-    if (content) {
-        content.innerText = transcript;
-    }
-        
+    
+    content.innerText = transcript;
+    if (micText) micText.innerText = "You said: " + transcript;
+    
     takeCommand(transcript.toLowerCase());
-
 };
-window.addEventListener("load",()=>{
-    let btn = document.querySelector("#btn");
-    let voice = document.querySelector("#voice");
-    btn.addEventListener("click",()=>{
-        recognition.start();
-        btn.style.display="block";
-        voice.style.display="block";
-    });
+
+recognition.onend = () => {
+    voice.style.display = "none";
+    voice.classList.remove("active");
+    content.innerText = "Click here to talk to me";
+    btn.style.boxShadow = "";
+    if (micBtn) {
+        micBtn.style.transform = "";
+        micBtn.style.boxShadow = "";
+    }
+    if (micText) micText.innerText = "Tap the microphone to start talking";
+};
+// Main button click handler
+btn.addEventListener("click", () => {
+    recognition.start();
+    voice.style.display = "block";
+    voice.classList.add("active");
+    content.innerText = "Listening...";
+    btn.style.boxShadow = "0 0 40px rgba(212, 63, 130, 0.8), 0 0 80px rgba(61, 194, 238, 0.5)";
 });
+
+// Mic button click handler
+if (micBtn) {
+    micBtn.addEventListener("click", () => {
+        recognition.start();
+        micText.innerText = "Listening... Speak now!";
+        micBtn.style.transform = "scale(1.2)";
+        micBtn.style.boxShadow = "0 0 60px rgba(212, 63, 130, 0.8), 0 0 100px rgba(61, 194, 238, 0.5)";
+    });
+}
  function takeCommand(message, btn, voice) {
     if (message.includes("नमस्ते") || message.includes("hello") || message.includes("हेलो")) {
         speak("नमस्ते! मैं आपकी कैसे मदद कर सकती हूँ?");

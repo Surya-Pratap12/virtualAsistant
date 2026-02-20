@@ -3,23 +3,206 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bhishma,My virtual assistant</title>
+    <title>Bhishma - Your Virtual Assistant</title>
     <link rel="shortcut icon" href="logo.jpg" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Protest+Guerrilla&display=swap" rel="stylesheet">
 </head>
 <body>
-    <img src="logo.jpeg" alt="logo" id="logo">
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+        <div class="gradient-orb orb-4"></div>
+    </div>
 
-    <h1>I'm <span id="name">bhishma</span>, Your <span id="va">Virtual Assistant</span></h1>
-    <img src="logo.gif" alt="voice" id="voice">
-    <script src="script.js"></script> 
-    <button id ="btn"><img src="mic.svg" alt="mic"><span id="content">Click here for talk to me</span></button>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <img src="logo.jpeg" alt="logo" class="nav-logo">
+            <span class="brand-text">Bhishma</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="nav-link active">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="#features" class="nav-link">Features</a></li>
+        </ul>
+    </nav>
 
-  
-    
-    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="logo-container">
+                <div class="logo-glow"></div>
+                <img src="logo.jpeg" alt="logo" class="hero-logo">
+                <div class="orbit-ring"></div>
+                <div class="orbit-ring ring-2"></div>
+            </div>
+
+            <h1 class="hero-title">
+                <span class="title-line">I'm <span class="highlight-name">Bhishma</span></span>
+                <span class="title-line">Your <span class="highlight-va">Virtual Assistant</span></span>
+            </h1>
+
+            <p class="hero-subtitle">
+                Experience the future of voice assistance with AI-powered intelligence
+            </p>
+
+            <div class="voice-container">
+                <div class="voice-wave">
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <img src="logo.gif" alt="voice" class="voice-gif">
+                <div class="voice-wave wave-right">
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+
+            <button class="cta-button" id="btn">
+                <span class="btn-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                        <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                        <line x1="12" y1="19" x2="12" y2="23"></line>
+                        <line x1="8" y1="23" x2="16" y2="23"></line>
+                    </svg>
+                </span>
+                <span class="btn-text" id="content">Click here to talk to me</span>
+                <div class="btn-shine"></div>
+            </button>
+        </div>
+
+        <!-- Floating Particles -->
+        <div class="particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="section-header">
+            <h2 class="section-title">Powerful Features</h2>
+            <p class="section-subtitle">Discover what makes Bhishma special</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Voice Commands</h3>
+                <p class="feature-desc">Control everything with your voice. Open apps, search web, get information instantly.</p>
+                <div class="card-glow"></div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polyline points="12 6 12 12 16 14"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Time & Date</h3>
+                <p class="feature-desc">Get current time and date instantly with just a voice command.</p>
+                <div class="card-glow"></div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Bilingual Support</h3>
+                <p class="feature-desc">Communicate in English or Hindi. Bhishma understands both languages fluently.</p>
+                <div class="card-glow"></div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                        <line x1="8" y1="21" x2="16" y2="21"/>
+                        <line x1="12" y1="17" x2="12" y2="21"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Web Navigation</h3>
+                <p class="feature-desc">Open any website instantly - Google, YouTube, Facebook, Instagram and more.</p>
+                <div class="card-glow"></div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Smart Responses</h3>
+                <p class="feature-desc">Get intelligent answers to your questions with natural conversation flow.</p>
+                <div class="card-glow"></div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="3"/>
+                        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Always Learning</h3>
+                <p class="feature-desc">Constantly improving to serve you better with every interaction.</p>
+                <div class="card-glow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Assistant Section -->
+    <section class="assistant-section" id="assistant">
+        <div class="assistant-container">
+            <div class="mic-wrapper">
+                <div class="mic-pulse"></div>
+                <div class="mic-pulse pulse-2"></div>
+                <div class="mic-pulse pulse-3"></div>
+                <button class="mic-button" id="micBtn">
+                    <img src="mic.svg" alt="mic" class="mic-icon">
+                </button>
+            </div>
+            <p class="mic-text" id="micText">Tap the microphone to start talking</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="logo.jpeg" alt="logo" class="footer-logo">
+                <span>Bhishma</span>
+            </div>
+            <p class="footer-text">Your intelligent virtual assistant</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="#features">Features</a>
+            </div>
+            <p class="copyright">Created with by Suryapratap Singh</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
 </body>
 </html>
-
-
-
